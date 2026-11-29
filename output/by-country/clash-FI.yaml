@@ -18,16 +18,14 @@ proxies:
   servername: lesson10.schoolpizorbz.xyz
   client-fingerprint: firefox
 - name: 🇫🇮 芬兰 (Finland) 02 - xiaohe
-  server: 65.109.171.194
+  server: 89.167.80.209
   port: 443
   udp: true
   type: vless
-  uuid: da14e323-6af7-406f-a5c2-1eb7975ada8b
-  flow: xtls-rprx-vision
+  uuid: 87bd811a-09d0-4eb8-a391-2d3b739ab4c3
   tls: true
-  servername: mail1.besttotaldns.com
+  servername: edge-test-01.arrowinout.com
   skip-cert-verify: false
-  client-fingerprint: chrome
 proxy-groups:
 - name: PROXIES
   type: select
