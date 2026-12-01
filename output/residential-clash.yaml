@@ -5,12 +5,12 @@ mode: rule
 log-level: info
 proxies:
 - name: 🇰🇷 韩国 (South Korea) 01 (家宽) - xiaohe
-  server: 49.254.204.133
-  port: 1774
+  server: 211.233.33.228
+  port: 8388
   udp: true
   type: ss
-  cipher: aes-256-cfb
-  password: 1234!@#$
+  cipher: aes-256-gcm
+  password: qpowi_vip_tunnel_2026_secure
 - name: 🇭🇰 中国香港 (Hong Kong) 02 (家宽) - xiaohe
   server: 5641sdds.df6h451rh.xin
   port: 443
@@ -27,13 +27,15 @@ proxies:
   password: 0324fbc29561
   sni: px.ads.linkedin.com
   skip-cert-verify: true
-- name: 🇩🇪 德国 (Germany) 04 (移动家宽) - xiaohe
-  server: 47.254.170.95
-  port: 443
+- name: 🇹🇷 土耳其 (Turkey) 04 (移动家宽) - xiaohe
+  server: 188.132.174.62
+  port: 42238
   udp: true
-  type: ss
-  cipher: 2022-blake3-chacha20-poly1305
-  password: 8yO3ANWefuuGs1lRKXECQA1FEhxlWFV2ppQMcBaZo5Y=
+  type: vless
+  uuid: d63b4d0c-dbec-403a-8597-8b4ab557337d
+  network: ws
+  ws-opts:
+    path: /websocket
 proxy-groups:
 - name: PROXIES
   type: select
@@ -42,7 +44,7 @@ proxy-groups:
   - 🇰🇷 韩国 (South Korea) 01 (家宽) - xiaohe
   - 🇭🇰 中国香港 (Hong Kong) 02 (家宽) - xiaohe
   - 🇹🇼 中国台湾 (Taiwan) 03 (家宽) - xiaohe
-  - 🇩🇪 德国 (Germany) 04 (移动家宽) - xiaohe
+  - 🇹🇷 土耳其 (Turkey) 04 (移动家宽) - xiaohe
 - name: AUTO
   type: url-test
   url: https://www.gstatic.com/generate_204
@@ -51,6 +53,6 @@ proxy-groups:
   - 🇰🇷 韩国 (South Korea) 01 (家宽) - xiaohe
   - 🇭🇰 中国香港 (Hong Kong) 02 (家宽) - xiaohe
   - 🇹🇼 中国台湾 (Taiwan) 03 (家宽) - xiaohe
-  - 🇩🇪 德国 (Germany) 04 (移动家宽) - xiaohe
+  - 🇹🇷 土耳其 (Turkey) 04 (移动家宽) - xiaohe
 rules:
 - MATCH,PROXIES
