@@ -28,11 +28,7 @@
       "tls": {
         "enabled": true,
         "server_name": "pl4.mediacorp.fyi",
-        "insecure": false,
-        "utls": {
-          "enabled": true,
-          "fingerprint": "ios"
-        }
+        "insecure": false
       },
       "transport": {
         "type": "grpc",

@@ -27,7 +27,6 @@ proxies:
   tls: true
   servername: pl4.mediacorp.fyi
   skip-cert-verify: false
-  client-fingerprint: ios
   network: grpc
   grpc-opts:
     grpc-service-name: mobile.api.Event
